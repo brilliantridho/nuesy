@@ -1,0 +1,11 @@
+Folder ini berisi gambar-gambar makanan untuk website Nuesy.
+
+Gambar yang diperlukan:
+- jeruk.jpg
+- bayam.jpg
+- salmon.jpg
+- almond.jpg
+- pisang.jpg
+- brokoli.jpg
+
+Silakan tambahkan gambar-gambar tersebut ke folder ini.

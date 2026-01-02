@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Batang -->
+  <path d="M100,180 L100,120" stroke="#8B4513" stroke-width="6" />
+  
+  <!-- Bagian utama brokoli -->
+  <circle cx="100" cy="80" r="40" fill="#006400" />
+  
+  <!-- Detail brokoli -->
+  <circle cx="80" cy="60" r="15" fill="#006400" />
+  <circle cx="120" cy="60" r="15" fill="#006400" />
+  <circle cx="70" cy="85" r="15" fill="#006400" />
+  <circle cx="130" cy="85" r="15" fill="#006400" />
+  <circle cx="90" cy="50" r="12" fill="#006400" />
+  <circle cx="110" cy="50" r="12" fill="#006400" />
+  
+  <!-- Tekstur brokoli -->
+  <circle cx="80" cy="60" r="10" fill="#008000" />
+  <circle cx="120" cy="60" r="10" fill="#008000" />
+  <circle cx="70" cy="85" r="10" fill="#008000" />
+  <circle cx="130" cy="85" r="10" fill="#008000" />
+  <circle cx="90" cy="50" r="8" fill="#008000" />
+  <circle cx="110" cy="50" r="8" fill="#008000" />
+  <circle cx="100" cy="80" r="30" fill="#008000" />
+  
+  <!-- Detail tekstur -->
+  <circle cx="85" cy="65" r="3" fill="#006400" />
+  <circle cx="115" cy="65" r="3" fill="#006400" />
+  <circle cx="75" cy="90" r="3" fill="#006400" />
+  <circle cx="125" cy="90" r="3" fill="#006400" />
+  <circle cx="95" cy="55" r="3" fill="#006400" />
+  <circle cx="105" cy="55" r="3" fill="#006400" />
+  <circle cx="90" cy="75" r="3" fill="#006400" />
+  <circle cx="110" cy="75" r="3" fill="#006400" />
+  <circle cx="100" cy="65" r="3" fill="#006400" />
+</svg>
